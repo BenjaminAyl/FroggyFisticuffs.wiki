@@ -1,9 +1,9 @@
-###GET requests - elements the back-end will need to return to the front-end
+### GET requests - elements the back-end will need to return to the front-end
 
 - Board (difficulty)
 - User information
 
-###PUT requests - elements that the front-end will tell the back-end to store
+### PUT requests - elements that the front-end will tell the back-end to store
 
 - Board (difficulty)
 - User information (creating an account?)
